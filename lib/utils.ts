@@ -49,7 +49,7 @@ export function getAttendanceColor(percentage: number): string {
 }
 
 export function getAttendanceBg(percentage: number): string {
-  if (percentage >= 75) return 'bg-emerald-500/20 border-emerald-500/30';
+  if (percentage >= 75) return 'bg-emerald-500/20 border-emerald-500/30'; 
   if (percentage >= 65) return 'bg-amber-500/20 border-amber-500/30';
   return 'bg-red-500/20 border-red-500/30';
 }
