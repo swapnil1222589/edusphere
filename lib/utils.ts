@@ -12,7 +12,7 @@ export function formatDate(dateStr: string): string {
     year: 'numeric',
   });
 }
-
+ 
 export function formatTime(timeStr: string): string {
   const [h, m] = timeStr.split(':').map(Number);
   const ampm = h >= 12 ? 'PM' : 'AM';
