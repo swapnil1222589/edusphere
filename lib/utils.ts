@@ -30,7 +30,7 @@ export function getRelativeTime(dateStr: string): string {
   const diffDay = Math.floor(diffHour / 24);
 
   if (diffSec < 60) return 'just now';
-  if (diffMin < 60) return `${diffMin}m ago`;
+  if (diffMin < 60) return `${diffMin}m ago`; 
   if (diffHour < 24) return `${diffHour}h ago`;
   if (diffDay < 7) return `${diffDay}d ago`;
   return formatDate(dateStr);
