@@ -57,7 +57,7 @@ export function getAttendanceBg(percentage: number): string {
 export function truncate(str: string, n: number): string {
   return str.length > n ? str.slice(0, n - 1) + '…' : str;
 }
-
+ 
 export function formatCurrency(amount: number): string {
   return new Intl.NumberFormat('en-IN', {
     style: 'currency',
