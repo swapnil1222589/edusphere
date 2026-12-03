@@ -1,6 +1,6 @@
 'use client';
 import React, { useState, useEffect, useRef } from 'react';
-import Link from 'next/link';
+import Link from 'next/link'; 
 import { motion, useInView, AnimatePresence } from 'framer-motion';
 import {
   Layers, ArrowRight, CalendarCheck, ClipboardList, BookOpen, Briefcase,
