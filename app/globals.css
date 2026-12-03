@@ -44,7 +44,7 @@ body {
   font-family: 'Inter', system-ui, -apple-system, sans-serif;  
   font-feature-settings: 'cv02','cv03','cv04','cv11';
   -webkit-font-smoothing: antialiased;
-  min-height: 100vh;
+  min-height: 100vh; 
   transition: background 0.3s, color 0.3s;
 }
 
