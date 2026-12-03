@@ -15,7 +15,7 @@ const MOCK_USERS: Record<UserRole, User> = {
   student: { 
     id: 'stu-001',
     name: 'Aarav Sharma',
-    email: 'student@edusphere.edu',
+    email: 'student@edusphere.edu', 
     role: 'student',
     department: 'Computer Science & Engineering',
     rollNumber: 'CS2021001',
