@@ -2,7 +2,7 @@ import {
   AttendanceSummary, TimetableSlot, Assignment, Note, Event,
   PlacementDrive, LostFoundItem, MarketplaceItem, Club, 
   Notification, StudentRecord, FacultyRecord, Department, ChartDataPoint
-} from '@/types';
+} from '@/types'; 
 
 // ─── Attendance ─────────────────────────────────────────────────────────────── 
 export const mockAttendanceSummary: AttendanceSummary[] = [
