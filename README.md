@@ -8,7 +8,7 @@ EduSphere is a production-quality, fully responsive web application that serves 
 
 ### Student Portal
 - 📊 **Dashboards** – Attendance overview, upcoming classes, assignment deadlines, placement updates 
-- ✅ **Attendance** – Subject-wise tracking, monthly calendar, trend charts, low-attendance alerts
+- ✅ **Attendance** – Subject-wise tracking, monthly calendar, trend charts, low-attendance alerts 
 - 📅 **Timetable** – Weekly & daily view with color-coded subjects, room & faculty details
 - 📝 **Assignments** – Submit, track deadlines, view grades & feedback            
 - 📚 **New Notes** – Search, filter, favorite, and download study materials 
