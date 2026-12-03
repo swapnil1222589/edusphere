@@ -42,7 +42,7 @@ EduSphere is a production-quality, fully responsive web application that serves 
 
 ## 🚀 Quick Start 
 
-### Prerequisites
+### Prerequisites 
 - Node.js 18+
 - npm 9+
 
