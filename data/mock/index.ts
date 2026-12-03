@@ -14,7 +14,7 @@ export const mockAttendanceSummary: AttendanceSummary[] = [
   { subjectId: '6', subjectName: 'Machine Learning', subjectCode: 'CS306', totalClasses: 28, attended: 18, percentage: 64, color: '#ef4444' },
 ]; 
 
-export const mockAttendanceCalendar = Array.from({ length: 30 }, (_, i) => {
+export const mockAttendanceCalendar = Array.from({ length: 30 }, (_, i) => { 
   const date = new Date(2025, 6, i + 1);
   const day = date.getDay();
   if (day === 0 || day === 6) return { date: date.toISOString().split('T')[0], status: 'holiday' as const };
