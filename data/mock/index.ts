@@ -22,7 +22,7 @@ export const mockAttendanceCalendar = Array.from({ length: 30 }, (_, i) => {
   return {
     date: date.toISOString().split('T')[0],
     status: rand > 0.85 ? 'absent' as const : rand > 0.75 ? 'late' as const : 'present' as const,
-  };
+  }; 
 });
 
 export const mockAttendanceMonthly: ChartDataPoint[] = [
