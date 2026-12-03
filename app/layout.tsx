@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     title: 'EduSphere – Smart College Management Platform', 
     description: 'The modern way to manage college life.',  
     type: 'website',
-  },
+  }, 
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
