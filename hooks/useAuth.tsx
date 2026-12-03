@@ -32,7 +32,7 @@ const MOCK_USERS: Record<UserRole, User> = {
     role: 'faculty', 
     department: 'Computer Science & Engineering',
     employeeId: 'FAC001',
-    phone: '+91 98765 43220',
+    phone: '+91 98765 43220', 
     joinedAt: '2013-06-01',
     avatar: '',
   },
