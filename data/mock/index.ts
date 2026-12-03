@@ -25,7 +25,7 @@ export const mockAttendanceCalendar = Array.from({ length: 30 }, (_, i) => {
   }; 
 });
 
-export const mockAttendanceMonthly: ChartDataPoint[] = [
+export const mockAttendanceMonthly: ChartDataPoint[] = [ 
   { name: 'Jan', value: 88 }, { name: 'Feb', value: 82 }, { name: 'Mar', value: 91 },
   { name: 'Apr', value: 76 }, { name: 'May', value: 85 }, { name: 'Jun', value: 79 },
   { name: 'Jul', value: 83 },
