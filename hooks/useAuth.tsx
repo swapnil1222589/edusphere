@@ -9,7 +9,7 @@ interface AuthContextType {
   isLoading: boolean;  
 }
 
-const AuthContext = createContext<AuthContextType | null>(null);
+const AuthContext = createContext<AuthContextType | null>(null); 
 
 const MOCK_USERS: Record<UserRole, User> = {
   student: { 
