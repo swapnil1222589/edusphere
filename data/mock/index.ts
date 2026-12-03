@@ -1,6 +1,6 @@
 import {
   AttendanceSummary, TimetableSlot, Assignment, Note, Event,
-  PlacementDrive, LostFoundItem, MarketplaceItem, Club,
+  PlacementDrive, LostFoundItem, MarketplaceItem, Club, 
   Notification, StudentRecord, FacultyRecord, Department, ChartDataPoint
 } from '@/types';
 
