@@ -12,7 +12,7 @@ export const mockAttendanceSummary: AttendanceSummary[] = [
   { subjectId: '4', subjectName: 'Operating Systems', subjectCode: 'CS304', totalClasses: 36, attended: 24, percentage: 67, color: '#10b981' },
   { subjectId: '5', subjectName: 'Software Engineering', subjectCode: 'CS305', totalClasses: 30, attended: 28, percentage: 93, color: '#f59e0b' },
   { subjectId: '6', subjectName: 'Machine Learning', subjectCode: 'CS306', totalClasses: 28, attended: 18, percentage: 64, color: '#ef4444' },
-];
+]; 
 
 export const mockAttendanceCalendar = Array.from({ length: 30 }, (_, i) => {
   const date = new Date(2025, 6, i + 1);
