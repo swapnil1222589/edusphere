@@ -4,7 +4,7 @@ import {
   Notification, StudentRecord, FacultyRecord, Department, ChartDataPoint   
 } from '@/types'; 
 
-// ─── Attendance ───────────────────────────────────────────────────────────────  
+// ─── Attendances ───────────────────────────────────────────────────────────────  
 export const mockAttendanceSummary: AttendanceSummary[] = [
   { subjectId: '1', subjectName: 'Data Structures & Algorithms', subjectCode: 'CS301', totalClasses: 42, attended: 38, percentage: 90, color: '#6366f1' },
   { subjectId: '2', subjectName: 'Computer Networks', subjectCode: 'CS302', totalClasses: 38, attended: 26, percentage: 68, color: '#8b5cf6' },
