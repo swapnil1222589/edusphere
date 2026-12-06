@@ -31,7 +31,7 @@ export const mockAttendanceMonthly: ChartDataPoint[] = [
   { name: 'Jul', value: 83 },
 ];
 
-// ─── Timetable ────────────────────────────────────────────────────────────────
+// ─── Timetables ────────────────────────────────────────────────────────────────
 export const mockTimetable: TimetableSlot[] = [
   { id: '1', subjectId: '1', subjectName: 'Data Structures', subjectCode: 'CS301', faculty: 'Dr. Anjali Sharma', room: 'A-201', day: 'Monday', startTime: '09:00', endTime: '10:00', color: '#6366f1' },
   { id: '2', subjectId: '2', subjectName: 'Computer Networks', subjectCode: 'CS302', faculty: 'Prof. Ravi Kumar', room: 'B-102', day: 'Monday', startTime: '10:00', endTime: '11:00', color: '#8b5cf6' },
