@@ -17,7 +17,7 @@ export default function AdminDepartmentsPage() {
         <div>
           <h1 className="text-2xl font-bold text-[var(--text-primary)]">Department Management</h1>
           <p className="text-sm text-[var(--text-secondary)] mt-1">Overview of all college departments</p>
-        </div>
+        </div> 
         <Button icon={<Plus size={16} />}>Add Department</Button>
       </motion.div> 
 
