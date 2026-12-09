@@ -8,7 +8,7 @@ import { mockStudents, mockFaculty, mockDepartments, mockPlacementStats, mockStu
 import { BarChart, Bar, LineChart, Line, XAxis, YAxis, Tooltip, ResponsiveContainer, CartesianGrid } from 'recharts';
 import { Download, FileText, TrendingUp, Users, GraduationCap, Award } from 'lucide-react';
 import toast from 'react-hot-toast';
-
+ 
 export default function AdminReportsPage() {
   const reports = [
     { label: 'Student Enrollment Report', desc: 'Full breakdown of students by department, year, and status', icon: GraduationCap, color: '#6366f1' },
