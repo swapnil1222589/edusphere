@@ -3,7 +3,7 @@ import React, { useState } from 'react';
 import { motion } from 'framer-motion'; 
 import Card, { CardHeader, CardTitle } from '@/components/ui/Card';
 import Badge from '@/components/ui/Badge';
-import Button from '@/components/ui/Button';
+import Button from '@/components/ui/Button'; 
 import Avatar from '@/components/ui/Avatar'; 
 import { mockFaculty } from '@/data/mock';
 import { Search, Plus, MoreVertical, BookOpen } from 'lucide-react';
