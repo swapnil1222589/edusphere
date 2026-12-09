@@ -1,5 +1,5 @@
 'use client';
-import React from 'react';
+import React from 'react'; 
 import { motion } from 'framer-motion';
 //removed unused Cardheaders, cartitles 
 import Card, { CardHeader, CardTitle } from '@/components/ui/Card';
