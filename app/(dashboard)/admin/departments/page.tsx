@@ -10,7 +10,7 @@ import { Building2, Users, GraduationCap, Calendar, Plus } from 'lucide-react';
 
 const COLORS = ['#6366f1', '#8b5cf6', '#06b6d4', '#10b981', '#f59e0b', '#ef4444'];
 
-export default function AdminDepartmentsPage() {
+export default function AdminDepartmentsPage() { 
   return (
     <div className="page-wrapper space-y-6">
       <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
