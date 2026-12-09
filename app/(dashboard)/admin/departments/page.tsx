@@ -19,7 +19,7 @@ export default function AdminDepartmentsPage() {
           <p className="text-sm text-[var(--text-secondary)] mt-1">Overview of all college departments</p>
         </div>
         <Button icon={<Plus size={16} />}>Add Department</Button>
-      </motion.div>
+      </motion.div> 
 
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
         {mockDepartments.map((dept, i) => {
