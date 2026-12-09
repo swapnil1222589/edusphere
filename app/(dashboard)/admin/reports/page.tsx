@@ -32,7 +32,7 @@ export default function AdminReportsPage() {
               <Card hover className="flex items-center gap-4">
                 <div className="w-11 h-11 rounded-xl flex items-center justify-center flex-shrink-0" style={{ background: `${r.color}20` }}>
                   <Icon size={20} style={{ color: r.color }} />
-                </div>
+                </div> 
                 <div className="flex-1 min-w-0">
                   <p className="text-sm font-semibold text-[var(--text-primary)]">{r.label}</p>
                   <p className="text-xs text-[var(--text-muted)] mt-0.5">{r.desc}</p>
