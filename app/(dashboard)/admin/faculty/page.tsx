@@ -12,7 +12,7 @@ export default function AdminFacultyPage() {
   const [search, setSearch] = useState('');
   const filtered = mockFaculty.filter(f =>
     f.name.toLowerCase().includes(search.toLowerCase()) || f.employeeId.includes(search)
-  );
+  ); 
 
   return (
     <div className="page-wrapper space-y-6">
