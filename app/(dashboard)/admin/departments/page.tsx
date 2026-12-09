@@ -37,7 +37,7 @@ export default function AdminDepartmentsPage() {
                 <h3 className="text-sm font-bold text-[var(--text-primary)] mb-1">{dept.name}</h3>
                 <p className="text-xs text-[var(--text-muted)] mb-1">HOD: {dept.hodName}</p>
                 <p className="text-xs text-[var(--text-muted)] mb-4">Est. {dept.established}</p>
-                <div className="grid grid-cols-2 gap-2">  
+                <div className="grid grid-cols-2 gap-2">   
                   <div className="p-2.5 rounded-xl bg-white/5 text-center">
                     <p className="text-lg font-bold" style={{ color }}>{dept.studentCount}</p>
                     <p className="text-xs text-[var(--text-muted)]">Students</p>
