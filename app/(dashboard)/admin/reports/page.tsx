@@ -20,7 +20,7 @@ export default function AdminReportsPage() {
   return (
     <div className="page-wrapper space-y-6">
       <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }}>
-        <h1 className="text-2xl font-bold text-[var(--text-primary)]">Reports & Analytics</h1>
+        <h1 className="text-2xl font-bold text-[var(--text-primary)]">Reports & Analytics</h1> 
         <p className="text-sm text-[var(--text-secondary)] mt-1">Generate and download institutional reports</p>
       </motion.div>
 
