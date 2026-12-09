@@ -29,7 +29,7 @@ export default function AdminReportsPage() {
           const Icon = r.icon;
           return (
             <motion.div key={i} initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: i * 0.07 }}>
-              <Card hover className="flex items-center gap-4">
+              <Card hover className="flex items-center gap-4"> 
                 <div className="w-11 h-11 rounded-xl flex items-center justify-center flex-shrink-0" style={{ background: `${r.color}20` }}>
                   <Icon size={20} style={{ color: r.color }} />
                 </div> 
