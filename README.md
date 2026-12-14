@@ -16,7 +16,7 @@ EduSphere is a production-quality, fully responsive web application that serves 
 - 💼 **Placement Portal** – Company drives, eligibility check, application tracker
 - 🔍 **Lost & Found** – Report and find lost items on campus
 - 🛒 **Marketplace** – Buy, sell, and exchange among students
-- 👥 **Clubs** – Join coding, AI, robotics, photography, and sports clubs
+- 👥 **Clubs** – Join coding, AI, robotics, photography, and sports clubs 
 
 ### Faculty Portal
 - 📊 **Dashboard** – Student performance charts, submission tracker
