@@ -27,7 +27,7 @@ const MOCK_USERS: Record<UserRole, User> = {
   },
   faculty: { 
     id: 'fac-001',
-    name: 'Dr. Anjali Sharma',
+    name: 'Dr. Anjali Sharma', 
     email: 'faculty@edusphere.edu',
     role: 'faculty', 
     department: 'Computer Science & Engineering',
