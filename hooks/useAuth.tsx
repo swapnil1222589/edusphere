@@ -11,7 +11,7 @@ interface AuthContextType {
 
 const AuthContext = createContext<AuthContextType | null>(null); 
 
-const MOCK_USERS: Record<UserRole, User> = {
+const MOCK_USERS: Record<UserRole, User> = { 
   student: { 
     id: 'stu-001',
     name: 'Aarav Sharma',
