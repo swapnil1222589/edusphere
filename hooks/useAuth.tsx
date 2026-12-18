@@ -38,7 +38,7 @@ const MOCK_USERS: Record<UserRole, User> = {
   },
   admin: { 
     id: 'adm-001',
-    name: 'Prof. Ramesh Babu',
+    name: 'Prof. Ramesh Babu', 
     email: 'admin@edusphere.edu', 
     role: 'admin',
     department: 'Administration', 
